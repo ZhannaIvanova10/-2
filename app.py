@@ -53,3 +53,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Pull Request: hw-1 -> develop
+# Домашнее задание выполнено
